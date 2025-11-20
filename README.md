@@ -1,6 +1,7 @@
 # Frontend Mentor - Product preview card component solution
 
-This is a solution to the [Product preview card component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/product-preview-card-component-GO7UmttRfa). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+This is a solution to the [Testimonials grid section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+
 
 ## Overview
 
@@ -8,8 +9,7 @@ This is a solution to the [Product preview card component challenge on Frontend 
 
 Users should be able to:
 
-- View the optimal layout depending on their device's screen size
-- See hover and focus states for interactive elements
+- View the optimal layout for the site depending on their device's screen size
 
 ### Screenshot
 
@@ -22,6 +22,7 @@ Users should be able to:
 - Semantic HTML5 markup
 - SASS - `npm install -g sass`
 - Flexbox
+- CSS Grid and Grid Area
 - Mobile-first workflow
 
 ## Author
