@@ -47,7 +47,7 @@ body {
   @include flex(row, center, center, 0);
   max-width: 100%;
   min-height: 100vh;
-  padding-block: 10px;
+  // padding-block: 10px;
   padding-inline: clamp(1.6rem, -19.222rem + 31.11vw, 8rem);
   margin: 0 auto;
 }
